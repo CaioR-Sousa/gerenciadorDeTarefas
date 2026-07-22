@@ -1,0 +1,189 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.formulario {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
+
+.form {
+    display: flex;
+    gap: 10px;
+    align-items: end;
+    margin-bottom: 20px;
+}
+
+.form p {
+    flex: 1;
+}
+
+.form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#inTarefa {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#inTarefa:focus {
+    outline: none;
+    border-color: #0d6efd;
+}
+
+.form button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #0d6efd;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.form button:hover {
+    background: #0b5ed7;
+}
+
+.tarefas {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tarefas button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+#todas {
+    background: #dbeafe;
+}
+
+#todas:hover {
+    background: #bfdbfe;
+}
+
+#pendentes {
+    background: #fde68a;
+}
+
+#pendentes:hover {
+    background: #fcd34d;
+}
+
+#concluidas {
+    background: #bbf7d0;
+}
+
+#concluidas:hover {
+    background: #86efac;
+}
+
+.resp {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.resp div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    border-radius: 10px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+}
+
+.resp div button{
+    margin-left:8px;
+}
+
+.resp div p {
+    flex: 1;
+}
+
+.resp button {
+    margin-left: 8px;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    color: white;
+    transition: .3s;
+}
+
+.resp button:first-of-type {
+    background: #198754;
+}
+
+.resp button:first-of-type:hover {
+    background: #157347;
+}
+
+.resp button:last-of-type {
+    background: #dc3545;
+}
+
+.resp button:last-of-type:hover {
+    background: #bb2d3b;
+}
+
+@media (max-width: 600px) {
+
+    .form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .tarefas {
+        flex-direction: column;
+    }
+
+    .resp div {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .resp button {
+        width: 100%;
+        margin: 0;
+    }
+}
+
